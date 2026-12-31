@@ -1,11 +1,20 @@
-# home-lab
+# Home Lab
 
-Personal Project for reusing my old Thinkpad and learning DevOps-Tools along  
+Personal project for repurposing my old Thinkpad and learning DevOps-Tools along
 the way.
 
-## Current Tech-Stack
+## Current Stack
 
-- kubernetes with Microk8s
-    - cert-manager
-- helm
-- Ubuntu 24.0.2 LTS on Lenovo Thinkpad
+### OS
+  - Ubuntu 24.04.2 LTS
+
+### K8s
+  - Microk8s by Canonical
+
+#### Addons
+  - Cert-Manager
+  - CoreDNS
+  - Ingress
+
+### CD
+  - FluxCD
