@@ -1,4 +1,3 @@
----
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -35,8 +34,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: 
-    web-service
+  name: web-service
   labels:
     app.kubernetes.io/name: web-service
 spec:
@@ -50,4 +48,3 @@ spec:
     - port: 443
       targetPort: https
       name: https
-      
