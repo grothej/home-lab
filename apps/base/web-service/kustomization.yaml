@@ -5,9 +5,8 @@ namespace: web-service
 
 resources:
   - deployment.yaml
-  - service.yaml
-  - ingress.yaml
   - home-ingress.yaml
+  - service.yaml
 
 labels:
   - pairs:
