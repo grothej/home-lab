@@ -2,6 +2,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: default-ingress
+  namespace: web-service
   annotations:
     cert-manager.io/cluster-issuer: "my-ca-issuer"
 spec:
