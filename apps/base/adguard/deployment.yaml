@@ -4,7 +4,7 @@ metadata:
   name: adguard
 spec:
   # Avoid running two pods at the same time, since they would both bind to host port 53,
-  # blocking the start up of the new pod.
+  # blocking the startup of the new pod.
   replicas: 1
   strategy:
     type: Recreate
@@ -19,7 +19,7 @@ spec:
           image: adguard/adguardhome:v1.0.3
           imagePullPolicy: IfNotPresent
           securityContext:
-            # Run as root with limited capabilties during first start up
+            # Run as root with limited capabilities during first startup
             runAsUser: 0
             capabilities:
               drop: [ALL]

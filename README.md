@@ -1,6 +1,6 @@
 # Home Lab
 
-Personal project for repurposing my old Thinkpad and learning DevOps-Tools along
+Personal project for repurposing my old ThinkPad and learning DevOps tools along
 the way.
 
 ## Current Stack
@@ -8,13 +8,18 @@ the way.
 ### OS
   - Ubuntu 24.04.2 LTS
 
-### K8s
-  - Microk8s by Canonical
+### Kubernetes
+  - MicroK8s by Canonical
 
 #### Addons
-  - Cert-Manager
-  - CoreDNS
-  - Ingress
+
+For available addons, have a look at https://canonical.com/microk8s/docs/addons
+
+  - cert-manager
+  - dns (CoreDNS)
+  - ingress
+  - hostpath-storage
 
 ### CD
-  - FluxCD
+
+  - Flux CD
