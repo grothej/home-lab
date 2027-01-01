@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: adguard-ingress
+  annotations:
+    cert-manager.io/cluster-issuer: "letsencrypt-issuer"
+spec:
+  tls:
+    - hosts:
+        - "dns.home.jgrothe.org"
+      secretName: home-server-tls
+  rules:
+    - host: "dns.home.jgrothe.org"
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: adguard
+                port:
+                  name: admin-panel
